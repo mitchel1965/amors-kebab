@@ -23,11 +23,11 @@ body{font:17px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:va
 .entwurf{background:var(--dunkel);color:#fff;text-align:center;font-size:13px;padding:7px 16px}
 .wrap{max-width:760px;margin:0 auto;padding:0 20px}
 header{background:var(--rot);color:#fff;padding:44px 0 52px;overflow:hidden}
-header .wrap{display:grid;grid-template-columns:1fr 110px;gap:12px;align-items:center}
+header .wrap{display:grid;grid-template-columns:1fr clamp(110px,38vw,280px);gap:12px;align-items:center}
 h1{font-size:clamp(46px,14vw,92px);line-height:.92;font-weight:900;letter-spacing:-.03em}
 header p{margin-top:18px;font-size:19px;max-width:26ch}
 .status{display:inline-block;margin-top:20px;background:var(--gelb);color:var(--dunkel);font-weight:700;padding:8px 14px;border-radius:6px}
-svg{width:100%;height:auto}
+header img{width:100%;height:auto;display:block}
 section{padding:44px 0;border-bottom:1px solid var(--linie)}
 h2{font-size:30px;line-height:1.1;font-weight:850;letter-spacing:-.02em;margin-bottom:18px}
 h4{font-size:16px;margin:18px 0 2px}
@@ -72,12 +72,7 @@ a:focus-visible{outline:3px solid var(--gelb);outline-offset:2px}
     <p>Liebe auf den ersten Biss! Direkt an der B1 in Heyrothsberge.</p>
     <span class="status" id="status">Täglich geöffnet</span>
   </div>
-  <svg viewBox="0 0 110 220" aria-hidden="true">
-    <rect x="52" y="4" width="6" height="212" rx="3" fill="#ffe9c2"/>
-    <path d="M14 38Q55 22 96 38L78 178Q55 190 32 178Z" fill="#8a4a20"/>
-    <path d="M17 60Q55 74 93 60M20 86Q55 100 90 86M23 112Q55 126 87 112M27 138Q55 152 83 138M30 162Q55 174 80 162" fill="none" stroke="#d98a42" stroke-width="7" stroke-linecap="round"/>
-    <rect x="22" y="194" width="66" height="9" rx="4" fill="#ffc23d"/>
-  </svg>
+  <img src="images/logo.webp" width="640" height="608" alt="Logo von Amor's Kebab">
 </div></header>
 <main>
 <div class="buehne"><div class="wrap">
