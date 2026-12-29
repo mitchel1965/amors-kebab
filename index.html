@@ -35,6 +35,11 @@ h4{font-size:16px;margin:18px 0 2px}
 .aktionen a{display:block;text-align:center;padding:18px 12px;border-radius:10px;font-weight:700;font-size:18px;text-decoration:none;border:2px solid var(--rot);color:var(--rot);background:#fff}
 .aktionen a:first-child{background:var(--rot);color:#fff}
 @media (min-width:640px){.aktionen{grid-template-columns:repeat(4,1fr)}}
+.galerie{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:8px}
+.galerie figure{margin:0}
+.galerie img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:10px;display:block}
+.galerie figcaption{font-size:14px;color:var(--grau);margin-top:4px}
+@media (min-width:640px){.galerie{grid-template-columns:repeat(5,1fr)}}
 .zeile{display:flex;justify-content:space-between;gap:16px;padding:11px 0;border-bottom:1px dashed var(--linie)}
 .preis{font-weight:700;white-space:nowrap}
 .hinweis{color:var(--grau);font-size:14px;margin-top:16px}
@@ -70,6 +75,15 @@ a:focus-visible{outline:3px solid var(--gelb);outline-offset:2px}
     <a href="https://www.google.com/maps/search/?api=1&amp;query=K%C3%B6nigsborner+Str.+1+39175+Biederitz" target="_blank" rel="noopener">Route (Google Maps)</a>
     <a href="#catering">Catering</a>
   </nav>
+</div>
+<div class="wrap">
+  <div class="galerie" aria-label="Unsere Gerichte">
+    <figure><img src="images/burger.jpg" alt="Burger" loading="lazy"><figcaption>Burger</figcaption></figure>
+    <figure><img src="images/pasta.jpg" alt="Rigatoni Pasta" loading="lazy"><figcaption>Amors Pasta</figcaption></figure>
+    <figure><img src="images/dinner-teller.jpg" alt="Dönerteller mit Pommes" loading="lazy"><figcaption>Dönerteller</figcaption></figure>
+    <figure><img src="images/doener.jpg" alt="Döner im Brot" loading="lazy"><figcaption>Döner</figcaption></figure>
+    <figure><img src="images/vegetarisch.jpg" alt="Vegetarischer Döner" loading="lazy"><figcaption>Vegetarisch</figcaption></figure>
+  </div>
 </div>
 <section id="laden"><div class="wrap">
   <h2>Der neue Laden an der B1</h2>
