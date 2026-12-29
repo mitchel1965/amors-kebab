@@ -48,6 +48,13 @@ h4{font-size:16px;margin:18px 0 2px}
 a{color:var(--rot)}
 footer{padding:28px 0;font-size:14px;color:var(--grau)}
 footer a{margin-right:16px}
+.muster-punkte{background-color:var(--papier);background-image:radial-gradient(rgba(42,21,18,.09) 1.2px,transparent 1.5px);background-size:18px 18px}
+.grau-warm{background-color:#efe4d0}
+.dunkel{background-color:var(--dunkel);background-image:repeating-linear-gradient(135deg,rgba(255,255,255,.035) 0 2px,transparent 2px 14px);color:var(--papier);border-bottom-color:#4a2a24}
+.dunkel h2{color:var(--gelb)}
+.dunkel a{color:var(--gelb)}
+.dunkel .hinweis{color:#d9c7a8}
+.dunkel .zeile{border-bottom-color:rgba(255,255,255,.18)}
 a:focus-visible{outline:3px solid var(--gelb);outline-offset:2px}
 </style>
 </head>
@@ -85,21 +92,21 @@ a:focus-visible{outline:3px solid var(--gelb);outline-offset:2px}
     <figure><img src="images/vegetarisch.jpg" alt="Vegetarischer Döner" loading="lazy"><figcaption>Vegetarisch</figcaption></figure>
   </div>
 </div>
-<section id="laden"><div class="wrap">
+<section id="laden" class="dunkel"><div class="wrap">
   <h2>Der neue Laden an der B1</h2>
   <p>Seit dem 22. Juni 2026 gibt es Amor's Kebab im festen Haus. Die Brüder Volcan Mehmet und Nihat Kocaoglu führen den Laden, nach dem Motto „Liebe auf den ersten Biss“.</p>
 </div></section>
-<section id="catering"><div class="wrap">
+<section id="catering" class="grau-warm"><div class="wrap">
   <h2>Catering</h2>
   <p>Wir machen auch Catering für deine Feier. Ruf an und sag, wie viele ihr seid: <a href="tel:+4915206768998">01520 6768998</a></p>
 </div></section>
-<section id="zeiten"><div class="wrap">
+<section id="zeiten" class="muster-punkte"><div class="wrap">
   <h2>Öffnungszeiten</h2>
   <div class="zeile" id="woche"><span>Montag bis Samstag</span><span class="preis">10:00 bis 21:00</span></div>
   <div class="zeile" id="sonntag"><span>Sonntag</span><span class="preis">11:00 bis 21:00</span></div>
   <p class="hinweis">An Feiertagen bitte kurz anrufen.</p>
 </div></section>
-<section id="weg"><div class="wrap">
+<section id="weg" class="dunkel"><div class="wrap">
   <h2>So findest du uns</h2>
   <p>Königsborner Str. 1<br>39175 Biederitz, OT Heyrothsberge</p>
   <p style="margin-top:12px">Vorbestellen: <a href="tel:+4915206768998">01520 6768998</a></p>
